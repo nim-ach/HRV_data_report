@@ -1,0 +1,14 @@
+factor,factor_label,category,n,denominator,percentage
+age_group,Age groups,60-69,184,402,45.77114427860697
+age_group,Age groups,70-79,190,402,47.2636815920398
+age_group,Age groups,80+,28,402,6.965174129353234
+sex_category,Sex,Female,294,402,73.13432835820896
+sex_category,Sex,Male,108,402,26.865671641791046
+bmi_category,Nutritional status,Underweight,17,402,4.2288557213930345
+bmi_category,Nutritional status,Normal,118,402,29.35323383084577
+bmi_category,Nutritional status,Overweight,117,402,29.104477611940297
+bmi_category,Nutritional status,Obesity,150,402,37.3134328358209
+sbp_category,Systolic pressure,<140 mmHg,298,402,74.12935323383084
+sbp_category,Systolic pressure,>=140 mmHg,104,402,25.870646766169155
+dbp_category,Diastolic pressure,<90 mmHg,354,402,88.05970149253731
+dbp_category,Diastolic pressure,>=90 mmHg,48,402,11.940298507462687

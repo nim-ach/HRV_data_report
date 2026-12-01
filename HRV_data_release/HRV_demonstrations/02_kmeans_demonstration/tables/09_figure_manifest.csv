@@ -1,0 +1,6 @@
+figure,description
+01_partition_metric_overview.png,Overview of internal partition metrics across predefined k values.
+02_pca_partition_grid.png,PCA projections of HRV-based K-means partitions for k=2 through k=5.
+03_centroid_heatmaps_by_k.png,Standardized centroid heatmaps for k=2 through k=5.
+04_reference_partition_context_profiles.png,"Non-HRV continuous profiles, sex composition, and cluster sizes for the reference partition."
+05_reference_partition_profile_heatmaps.png,Cluster-level standardized summaries for HRV and non-HRV medians in the reference partition.

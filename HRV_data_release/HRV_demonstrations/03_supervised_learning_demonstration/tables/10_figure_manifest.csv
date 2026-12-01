@@ -1,0 +1,8 @@
+figure,description
+01_stratified_split_diagnostics.png,"Quintile/decile coverage for regression targets, class prevalence and held-out fold sizes."
+02_regression_oof_scatter.png,Observed versus held-out predictions for baseline and default Random Forest regressors under target-quantile stratification.
+03_regression_residuals.png,Per-target out-of-fold residual distributions for default regressors and training-mean baseline under randomized target-quantile stratification.
+04_regression_model_comparison.png,Side-by-side regression MAE comparisons with mean held-out fold R-squared annotations.
+05_classification_roc_pr_curves.png,"Mean interpolated held-out fold ROC/PR curves; AUC and AP are mean fold scores, not pooled OOF rankings."
+06_classification_confusion_matrices.png,Out-of-fold class decisions for fixed class-balanced Logistic Regression models.
+07_classification_metric_summary.png,Mean and standard deviation of fold-wise classification metrics across predefined tasks and models.

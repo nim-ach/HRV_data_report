@@ -1,0 +1,6 @@
+feature,label,preprocessing,original_min,original_max,transformed_mean,transformed_std
+t2m_pre_sdnn,SDNN,z-score,4.8,430.0,-1.2372634702290302e-16,0.9999999999999999
+t2m_pre_rmssd,RMSSD,z-score,0.5,70.0,1.1488875080698137e-16,1.0
+t2m_pre_hf,HF,log1p + z-score,1.0,13160.0,2.2977750161396274e-16,1.0
+t2m_pre_lf,LF,log1p + z-score,7.0,10220.0,4.949053880916121e-16,1.0
+t2m_pre_vlf,VLF,log1p + z-score,1.0,2340.0,-7.070076972737315e-17,0.9999999999999999

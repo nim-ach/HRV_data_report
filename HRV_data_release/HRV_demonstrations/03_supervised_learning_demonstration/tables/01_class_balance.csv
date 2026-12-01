@@ -1,0 +1,4 @@
+task,positive_definition,n_total,negative_n,positive_n,positive_pct
+Obesity,Obesity,402,252,150,37.31
+Elevated SBP,>=140 mmHg,402,298,104,25.87
+Elevated DBP,>=90 mmHg,402,354,48,11.94

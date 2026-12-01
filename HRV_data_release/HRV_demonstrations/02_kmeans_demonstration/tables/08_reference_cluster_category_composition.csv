@@ -1,0 +1,27 @@
+cluster,variable,level,n,pct_within_cluster
+C1,sex_category,Female,155,65.96
+C1,sex_category,Male,80,34.04
+C2,sex_category,Female,139,83.23
+C2,sex_category,Male,28,16.77
+C1,age_group,60-69,99,42.13
+C1,age_group,70-79,115,48.94
+C1,age_group,80+,21,8.94
+C2,age_group,60-69,85,50.9
+C2,age_group,70-79,75,44.91
+C2,age_group,80+,7,4.19
+C1,bmi_category,Underweight,9,3.83
+C1,bmi_category,Normal,71,30.21
+C1,bmi_category,Overweight,75,31.91
+C1,bmi_category,Obesity,80,34.04
+C2,bmi_category,Underweight,8,4.79
+C2,bmi_category,Normal,47,28.14
+C2,bmi_category,Overweight,42,25.15
+C2,bmi_category,Obesity,70,41.92
+C1,sbp_category,<140 mmHg,178,75.74
+C1,sbp_category,>=140 mmHg,57,24.26
+C2,sbp_category,<140 mmHg,120,71.86
+C2,sbp_category,>=140 mmHg,47,28.14
+C1,dbp_category,<90 mmHg,207,88.09
+C1,dbp_category,>=90 mmHg,28,11.91
+C2,dbp_category,<90 mmHg,147,88.02
+C2,dbp_category,>=90 mmHg,20,11.98

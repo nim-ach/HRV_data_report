@@ -1,0 +1,6 @@
+figure,description
+01_population_composition.png,Marginal category frequencies and percentages for five predefined factors
+02_hrv_distributions.png,Original-scale temporal HRV and log1p display of nonnegative spectral measurements
+03_cross_domain_spearman.png,Predefined Spearman heatmap between five HRV measures and four contextual variables
+04_selected_relationships.png,Four prespecified cross-domain scatterplots with descriptive binned summaries
+05_age_bmi_support.png,Descriptive counts of age-group by BMI category combinations

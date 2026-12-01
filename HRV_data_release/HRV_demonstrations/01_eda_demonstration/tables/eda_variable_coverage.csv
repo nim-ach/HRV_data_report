@@ -1,0 +1,21 @@
+domain,variable,n_records,n_available,n_missing
+Primary HRV,t2m_pre_sdnn,402,402,0
+Primary HRV,t2m_pre_rmssd,402,402,0
+Primary HRV,t2m_pre_hf,402,402,0
+Primary HRV,t2m_pre_lf,402,402,0
+Primary HRV,t2m_pre_vlf,402,402,0
+Complementary cardiac,t2m_pre_mean_rr,402,402,0
+Complementary cardiac,t2m_pre_mean_hr,402,402,0
+Continuous context,age,402,402,0
+Continuous context,weight_kg,402,402,0
+Continuous context,height_cm,402,402,0
+Continuous context,imc,402,402,0
+Continuous context,bp_systolic,402,402,0
+Continuous context,bp_diastolic,402,402,0
+Continuous context,bp_pam,402,402,0
+Continuous context,bp_pp,402,402,0
+Categorical factors,age_group,402,402,0
+Categorical factors,sex_category,402,402,0
+Categorical factors,bmi_category,402,402,0
+Categorical factors,sbp_category,402,402,0
+Categorical factors,dbp_category,402,402,0

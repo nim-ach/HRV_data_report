@@ -1,0 +1,26 @@
+direction,task,fold,train_n,test_n,quantile_bins,test_target_min,test_target_median,test_target_max,test_positive_n,test_positive_pct
+regression,SDNN,1,321,81,10.0,6.5,153.0,355.0,,
+regression,SDNN,2,321,81,10.0,4.8,151.0,318.0,,
+regression,SDNN,3,322,80,10.0,6.9,148.5,430.0,,
+regression,SDNN,4,322,80,10.0,6.8,152.5,337.0,,
+regression,SDNN,5,322,80,10.0,6.4,150.5,358.0,,
+regression,RMSSD,1,321,81,10.0,1.2,13.7,32.3,,
+regression,RMSSD,2,321,81,10.0,0.5,13.7,35.9,,
+regression,RMSSD,3,322,80,10.0,1.0,13.65,70.0,,
+regression,RMSSD,4,322,80,10.0,3.6,13.850000000000001,33.3,,
+regression,RMSSD,5,322,80,10.0,0.5,13.6,70.0,,
+classification,Obesity,1,321,81,,,,,30.0,37.03703703703704
+classification,Obesity,2,321,81,,,,,30.0,37.03703703703704
+classification,Obesity,3,322,80,,,,,30.0,37.5
+classification,Obesity,4,322,80,,,,,30.0,37.5
+classification,Obesity,5,322,80,,,,,30.0,37.5
+classification,Elevated SBP,1,321,81,,,,,21.0,25.925925925925924
+classification,Elevated SBP,2,321,81,,,,,21.0,25.925925925925924
+classification,Elevated SBP,3,322,80,,,,,20.0,25.0
+classification,Elevated SBP,4,322,80,,,,,21.0,26.25
+classification,Elevated SBP,5,322,80,,,,,21.0,26.25
+classification,Elevated DBP,1,321,81,,,,,10.0,12.345679012345679
+classification,Elevated DBP,2,321,81,,,,,10.0,12.345679012345679
+classification,Elevated DBP,3,322,80,,,,,9.0,11.25
+classification,Elevated DBP,4,322,80,,,,,9.0,11.25
+classification,Elevated DBP,5,322,80,,,,,10.0,12.5

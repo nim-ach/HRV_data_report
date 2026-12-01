@@ -1,0 +1,55 @@
+{
+  "timestamp_utc": "2026-12-01T20:45:10.947834+00:00",
+  "input_file": "HRV_data_release/HRV_data/dataset_final.csv",
+  "input_sha256": "60454988ea9e35c440990c135352a4855cccd5487a31b49a33085fdbde543392",
+  "n_records": 402,
+  "n_regression_tasks": 2,
+  "n_classification_tasks": 3,
+  "regression_features": [
+    "age",
+    "weight_kg",
+    "height_cm",
+    "bp_systolic",
+    "bp_diastolic",
+    "sex_category"
+  ],
+  "classification_features": [
+    "t2m_pre_sdnn",
+    "t2m_pre_rmssd",
+    "t2m_pre_hf",
+    "t2m_pre_lf",
+    "t2m_pre_vlf"
+  ],
+  "n_folds": 5,
+  "splitting_strategy": {
+    "regression": "randomized stratified by up to 10 target quantile bins; separate per target",
+    "classification": "randomized stratified by task-specific binary class",
+    "shuffle": true,
+    "random_state": 42
+  },
+  "regression_quantile_bins_used": {
+    "SDNN": 10,
+    "RMSSD": 10
+  },
+  "regression_models": [
+    "Dummy",
+    "Linear Regression",
+    "Random Forest",
+    "SVM",
+    "KNN"
+  ],
+  "classification_models": [
+    "Dummy",
+    "Logistic Regression",
+    "Random Forest",
+    "SVM",
+    "KNN"
+  ],
+  "class_weight_policy": "balanced for Logistic Regression, Random Forest, SVM only; KNN/Dummy default",
+  "hyperparameter_search": false,
+  "training_only_model_preprocessing": true,
+  "primary_metric_aggregation": "arithmetic mean and sample SD across held-out folds",
+  "pooled_oof_roc_auc_or_ap_used": false,
+  "figures_generated": 7,
+  "tables_generated": 10
+}

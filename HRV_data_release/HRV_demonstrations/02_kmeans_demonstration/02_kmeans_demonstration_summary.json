@@ -1,0 +1,18 @@
+{
+  "input_file": "/home/dmedina/Desktop/colabs/HRV_data_report/HRV_data_release/HRV_data/dataset_final.csv",
+  "input_sha256": "60454988ea9e35c440990c135352a4855cccd5487a31b49a33085fdbde543392",
+  "timestamp_utc": "2026-12-01T18:26:01.224047+00:00",
+  "n_records": 402,
+  "n_features_for_clustering": 5,
+  "k_values": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "reference_k": 2,
+  "explained_variance_pc1": 0.6144883351006318,
+  "explained_variance_pc2": 0.19857062075981752,
+  "figures_generated": 5,
+  "tables_generated": 9
+}
