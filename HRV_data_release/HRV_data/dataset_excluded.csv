@@ -1,0 +1,6 @@
+source_excel_row,redcap_repeat_instrument,sex,age,t2m_pre_mean_rr,t2m_pre_mean_hr,t2m_pre_sdnn,t2m_pre_rmssd,t2m_pre_hf,t2m_pre_lf,t2m_pre_vlf,bp_systolic,bp_diastolic,bp_pam,bp_pp,imc,weight_kg,height_cm,height_m,age_group,sex_category,sbp_category,dbp_category,bmi_category,bmi_reference,exclusion_count,exclusion_reasons
+45,,1,59,741.0,81.0,34.0,40.0,40,20,20,104,72,82.66666666666667,32,27.85200797922391,74.0,163,1.63,<60,Female,<140 mmHg,<90 mmHg,Overweight,MINSAL adult (<60),1,AGE_BELOW_60
+113,,1,57,784.0,77.0,376.0,27.2,347,795,182,117,76,89.66666666666667,41,31.12244897959184,61.0,140,1.4,<60,Female,<140 mmHg,<90 mmHg,Obesity,MINSAL adult (<60),1,AGE_BELOW_60
+119,,1,55,798.0,75.0,136.0,12.7,55,101,17,120,64,82.66666666666667,56,32.40615716986227,84.0,161,1.61,<60,Female,<140 mmHg,<90 mmHg,Obesity,MINSAL adult (<60),1,AGE_BELOW_60
+342,,1,59,909.0,66.0,133.0,12.3,45,33,41,117,66,83.0,51,47.66600920447074,116.0,156,1.56,<60,Female,<140 mmHg,<90 mmHg,Obesity,MINSAL adult (<60),1,AGE_BELOW_60
+404,,1,57,901.0,67.0,130.0,14.0,45,91,34,133,84,100.33333333333331,49,30.021501886486263,74.0,157,1.57,<60,Female,<140 mmHg,<90 mmHg,Obesity,MINSAL adult (<60),1,AGE_BELOW_60

@@ -1,0 +1,47 @@
+name: hrv_data_report
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # Jupyter ecosystem
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - nbformat
+  - nbconvert
+
+  # Core scientific stack
+  - numpy
+  - pandas
+  - scipy
+
+  # Visualization
+  - matplotlib
+  - seaborn
+
+  # Machine learning and statistics
+  - scikit-learn
+  - statsmodels
+  - scikit-posthocs
+  - umap-learn
+
+  # Graph/community detection
+  - python-igraph
+  - leidenalg
+
+  # File I/O
+  - openpyxl
+  - xlsxwriter
+
+  # Utilities
+  - tqdm
+  - pyyaml
+  - tabulate
+
+  # Optional compatibility helpers commonly useful in notebook workflows
+  - joblib
+  - python-dateutil
