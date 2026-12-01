@@ -1,0 +1,6 @@
+figure,kind,description
+figures/multipanels/01_category_marginal_counts.png,marginal_counts,"Five individual category counts and percentages, plus least-represented levels"
+figures/multipanels/02_demography_anthropometry_crosstabs.png,pairwise_crosstabs,3 category cross-tabulations (n and row percentage; no inference)
+figures/multipanels/03_blood_pressure_bmi_crosstabs.png,pairwise_crosstabs,3 category cross-tabulations (n and row percentage; no inference)
+figures/multipanels/04_demographic_bp_crosstabs.png,pairwise_crosstabs,4 category cross-tabulations (n and row percentage; no inference)
+figures/multipanels/05_pairwise_cell_support.png,pairwise_support,Occupied vs empty cells and descriptive sizes across the ten factor pairs

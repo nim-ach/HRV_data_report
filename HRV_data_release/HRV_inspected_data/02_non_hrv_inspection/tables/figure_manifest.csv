@@ -1,0 +1,9 @@
+figure,kind,description
+figures/multipanels/01_age_anthropometry_distribution_profiles.png,distribution_profiles,4 variables × 3 descriptive views (original units)
+figures/multipanels/02_blood_pressure_distribution_profiles.png,distribution_profiles,4 variables × 3 descriptive views (original units)
+figures/multipanels/03_non_hrv_qq_diagnostics.png,qq_multipanel,"Eight Q–Q distribution diagnostics, no hypothesis tests"
+figures/multipanels/04_non_hrv_tukey_tails.png,iqr_tail_summary,Percentages beyond Tukey sample fences at 1.5× and 3×IQR
+figures/multipanels/05_non_hrv_spearman_heatmap.png,spearman_heatmap,Rank correlations across eight continuous non-HRV measurements
+figures/multipanels/06_age_anthropometry_pair_grid.png,pair_grid,Diagonal distributions plus all unique pairwise scatterplots
+figures/multipanels/07_blood_pressure_pair_grid.png,pair_grid,Diagonal distributions plus all unique pairwise scatterplots
+figures/multipanels/08_age_anthropometry_pressure_cross_domain.png,cross_domain_scatter_grid,Eight age/anthropometry versus pressure relationships

@@ -1,0 +1,11 @@
+factor_a,factor_b,comparison,n_pair_complete,n_pair_missing,n_possible_cells,n_occupied_cells,n_empty_cells,n_occupied_cells_below_5,n_occupied_cells_below_10,min_occupied_n,median_occupied_n,max_occupied_n
+age_group,sex_category,Age group × Sex,402,0,6,6,0,0,1,6,51.0,141
+age_group,bmi_category,Age group × BMI category,402,0,12,12,0,2,3,1,29.5,80
+sex_category,bmi_category,Sex × BMI category,402,0,8,8,0,1,1,2,40.5,112
+sbp_category,dbp_category,SBP category × DBP category,402,0,4,4,0,0,0,15,52.0,283
+bmi_category,sbp_category,BMI category × SBP category,402,0,8,8,0,1,1,3,36.5,105
+bmi_category,dbp_category,BMI category × DBP category,402,0,8,7,1,0,1,9,24.0,126
+age_group,sbp_category,Age group × SBP category,402,0,6,6,0,0,1,7,48.5,143
+age_group,dbp_category,Age group × DBP category,402,0,6,5,1,0,0,17,31.0,173
+sex_category,sbp_category,Sex × SBP category,402,0,4,4,0,0,0,31,75.0,221
+sex_category,dbp_category,Sex × DBP category,402,0,4,4,0,0,0,18,60.0,264

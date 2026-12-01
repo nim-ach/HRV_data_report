@@ -1,0 +1,4 @@
+check,description,n_compared,tolerance,max_abs_difference,n_above_tolerance,action
+height_m_vs_height_cm,Height in meters versus centimeters / 100,402,0.01,0.0,0,documentation_only_no_changes
+pulse_pressure_vs_sbp_minus_dbp,Stored PP versus SBP − DBP,402,0.01,0.0,0,documentation_only_no_changes
+map_vs_dbp_plus_one_third_pp,Stored MAP versus DBP + (SBP − DBP) / 3,402,0.1,2.842170943040401e-14,0,documentation_only_no_changes

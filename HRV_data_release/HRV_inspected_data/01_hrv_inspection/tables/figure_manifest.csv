@@ -1,0 +1,10 @@
+figure,kind,description
+figures/multipanels/01_primary_hrv_distribution_profiles.png,distribution_profiles,"5 variables × 3 views: histogram/KDE, violin/quartiles, ECDF"
+figures/multipanels/02_cardiac_interval_rate_profiles.png,distribution_profiles,"2 variables × 3 views: histogram/KDE, violin/quartiles, ECDF"
+figures/multipanels/03_original_vs_log1p_distributions.png,scale_comparison,"Seven HRV/interval measures, original and visualization-only log1p histograms"
+figures/multipanels/04_normal_qq_grid.png,qq_panel,Normal-reference Q–Q plots for the seven observed measures
+figures/multipanels/05_iqr_tail_summary.png,tail_overview,Side-by-side percentages outside 1.5× and 3× IQR fences
+figures/multipanels/06_hrv_spearman_heatmap.png,spearman_heatmap,Seven-variable Spearman coefficient matrix
+figures/multipanels/07_primary_hrv_log1p_pairplot.png,pairplot_log1p,Five main HRV measures: diagonal distributions and all 10 unique scatterplots
+figures/multipanels/08_selected_hrv_relationships.png,selected_scatter_grid,"Four key pairs: SDNN–RMSSD, HF–LF, LF–VLF and mean RR–mean HR"
+figures/multipanels/09_primary_hrv_vs_cardiac_measures.png,hrv_cardiac_scatter_grid,Five main HRV measures crossed with mean RR and mean HR

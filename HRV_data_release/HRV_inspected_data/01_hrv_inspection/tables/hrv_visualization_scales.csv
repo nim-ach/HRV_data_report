@@ -1,0 +1,8 @@
+variable,view,reason
+t2m_pre_sdnn,log1p,all observed values non-negative
+t2m_pre_rmssd,log1p,all observed values non-negative
+t2m_pre_hf,log1p,all observed values non-negative
+t2m_pre_lf,log1p,all observed values non-negative
+t2m_pre_vlf,log1p,all observed values non-negative
+t2m_pre_mean_rr,log1p,all observed values non-negative
+t2m_pre_mean_hr,log1p,all observed values non-negative

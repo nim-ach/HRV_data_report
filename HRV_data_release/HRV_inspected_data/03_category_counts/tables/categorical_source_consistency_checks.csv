@@ -1,0 +1,6 @@
+factor,n_records,n_mismatch,source_excel_rows_mismatched,validation
+age_group,402,0,,observed_category_matches_recorded_continuous_source
+sex_category,402,0,,observed_category_matches_recorded_continuous_source
+bmi_category,402,0,,observed_category_matches_recorded_continuous_source
+sbp_category,402,0,,observed_category_matches_recorded_continuous_source
+dbp_category,402,0,,observed_category_matches_recorded_continuous_source

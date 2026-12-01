@@ -1,0 +1,19 @@
+factor,factor_label,category,n,pct_valid,pct_of_all_records,n_valid_factor,n_missing_factor,n_total_records
+age_group,Age group,60-69,184,45.77114427860697,45.77114427860697,402,0,402
+age_group,Age group,70-79,190,47.2636815920398,47.2636815920398,402,0,402
+age_group,Age group,80+,28,6.965174129353234,6.965174129353234,402,0,402
+age_group,Age group,(missing),0,,0.0,402,0,402
+sex_category,Sex,Female,294,73.13432835820896,73.13432835820896,402,0,402
+sex_category,Sex,Male,108,26.865671641791046,26.865671641791046,402,0,402
+sex_category,Sex,(missing),0,,0.0,402,0,402
+bmi_category,BMI category,Underweight,17,4.2288557213930345,4.2288557213930345,402,0,402
+bmi_category,BMI category,Normal,118,29.35323383084577,29.35323383084577,402,0,402
+bmi_category,BMI category,Overweight,117,29.104477611940297,29.104477611940297,402,0,402
+bmi_category,BMI category,Obesity,150,37.3134328358209,37.3134328358209,402,0,402
+bmi_category,BMI category,(missing),0,,0.0,402,0,402
+sbp_category,SBP category,<140 mmHg,298,74.12935323383084,74.12935323383084,402,0,402
+sbp_category,SBP category,>=140 mmHg,104,25.870646766169155,25.870646766169155,402,0,402
+sbp_category,SBP category,(missing),0,,0.0,402,0,402
+dbp_category,DBP category,<90 mmHg,354,88.05970149253731,88.05970149253731,402,0,402
+dbp_category,DBP category,>=90 mmHg,48,11.940298507462687,11.940298507462687,402,0,402
+dbp_category,DBP category,(missing),0,,0.0,402,0,402
